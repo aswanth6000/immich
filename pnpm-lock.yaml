@@ -7,7 +7,7 @@ settings:
 
 overrides:
   canvas: 2.11.2
-  sharp: ^0.34.4
+  sharp: ^0.34.5
 
 packageExtensionsChecksum: sha256-3l4AQg4iuprBDup+q+2JaPvbPg/7XodWCE0ZteH+s54=
 
@@ -271,7 +271,7 @@ importers:
         specifier: ^4.0.0
         version: 4.3.0(prettier@3.6.2)(typescript@5.9.3)
       sharp:
-        specifier: ^0.34.4
+        specifier: ^0.34.5
         version: 0.34.5
       socket.io-client:
         specifier: ^4.7.4
@@ -533,7 +533,7 @@ importers:
         specifier: ^7.6.2
         version: 7.7.3
       sharp:
-        specifier: ^0.34.4
+        specifier: ^0.34.5
         version: 0.34.5
       sirv:
         specifier: ^3.0.0
