@@ -1,5 +1,5 @@
 # dev build
-FROM ghcr.io/immich-app/base-server-dev:202511181104@sha256:fd445b91d4db131aae71b143b647d2262818dac80946078ce231c79cb9acecba AS dev
+FROM ghcr.io/immich-app/base-server-dev:202511251104@sha256:2d3da071ff9d823ef4bff96c391e6174431ef70fb2e0c655c4f4005842e24ac4 AS dev
 
 ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0 \
   CI=1 \
